@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gaming R4D Diamond Store — Game Top-Ups & Diamonds</title>
+    <script>
+      // Defensive mechanism to prevent "Uncaught TypeError: Cannot set property fetch of #<Window> which has only a getter"
+      // raised by polyfills, third party components, or extension scripts attempting to re-assign or proxy window.fetch.
+      try {
+        let currentFetch = window.fetch;
+        Object.defineProperty(window, 'fetch', {
+          get() {
+            return currentFetch;
+          },
+          set(val) {
+            currentFetch = val;
+          },
+          configurable: true,
+          enumerable: true
+        });
+      } catch (e) {
+        console.warn("[GamingR4D] Safe-guard: Could not add custom setter to window.fetch:", e);
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
+

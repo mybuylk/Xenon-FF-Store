@@ -1,0 +1,6 @@
+{
+  "name": "Gaming R4D Diamond Store",
+  "description": "Premium e-commerce platform for game top-ups, in-game credits, diamonds, and gaming assets. Featuring safe instant deliveries, user dashboards, and comprehensive admin controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
